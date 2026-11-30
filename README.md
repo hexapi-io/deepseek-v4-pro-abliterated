@@ -1,3 +1,5 @@
+![DeepSeek V4 Pro Abliterated API cover](cover.jpg)
+
 # DeepSeek V4 Pro Abliterated API on HEX
 
 DeepSeek V4 Pro Abliterated API on HEX. OpenAI-compatible integration, streaming examples, and developer workflows for reviewing code.
